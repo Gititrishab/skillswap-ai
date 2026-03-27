@@ -1,0 +1,26 @@
+npm warn tar TAR_ENTRY_ERROR EPERM: operation not permitted, rename 'C:\skillswapai\node_modules\@tailwindcss\oxide-win32-x64-msvc\tailwindcss-oxide.win32-x64-msvc.node' -> 'C:\skillswapai\node_modules\@tailwindcss\oxide-win32-x64-msvc\tailwindcss-oxide.win32-x64-msvc.node.DELETE.41bed9712b689cf0af14b664c6d389b7'
+npm warn tar TAR_ENTRY_ERROR EPERM: operation not permitted, rename 'C:\skillswapai\node_modules\@eslint\config-helpers\dist\esm\index.d.ts' -> 'C:\skillswapai\node_modules\@eslint\config-helpers\dist\esm\index.d.ts.DELETE.d2b1c1e86c62da987a671c820c1dd5a7'
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules\\next',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\skillswapai\node_modules\next\types'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\next\\types'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     'C:\\skillswapai\\node_modules\\next',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\skillswapai\node_modules\next\dist\esm\server\route-matcher-providers\dev'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\next\\dist\\esm\\server\\route-matcher-providers\\dev'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error process terminated
+npm error signal SIGINT
+npm error A complete log of this run can be found in: C:\Users\Kishan Pandey\AppData\Local\npm-cache\_logs\2026-03-24T17_28_10_145Z-debug-0.log
+Terminate batch job (Y/N)? 

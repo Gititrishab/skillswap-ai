@@ -1,0 +1,19 @@
+
+> skill-swap-ai@0.1.0 dev
+> next dev
+
+ΓÜá Port 3000 is in use by an unknown process, using available port 3001 instead.
+Γû▓ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.47:3001
+- Environments: .env.local
+Γ£ô Ready in 3.4s
+Γ¿» Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          3804
+- Dir:          C:\skillswapai
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 3804 /F to stop it.
+[?25h

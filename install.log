@@ -1,0 +1,51 @@
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules\\is-string',
+npm warn cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\skillswapai\node_modules\is-string'] {
+npm warn cleanup       errno: -4082,
+npm warn cleanup       code: 'EBUSY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\is-string'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules',
+npm warn cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\skillswapai\node_modules\is-string'] {
+npm warn cleanup       errno: -4082,
+npm warn cleanup       code: 'EBUSY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\is-string'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules\\has-tostringtag',
+npm warn cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\skillswapai\node_modules\has-tostringtag'] {
+npm warn cleanup       errno: -4082,
+npm warn cleanup       code: 'EBUSY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\has-tostringtag'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules\\eslint-plugin-react',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\skillswapai\node_modules\eslint-plugin-react\node_modules\resolve\test\resolver\multirepo\packages'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\eslint-plugin-react\\node_modules\\resolve\\test\\resolver\\multirepo\\packages'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '\\\\?\\C:\\skillswapai\\node_modules\\next',
+npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\skillswapai\node_modules\next\dist\build\webpack'] {
+npm warn cleanup       errno: -4048,
+npm warn cleanup       code: 'EPERM',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\skillswapai\\node_modules\\next\\dist\\build\\webpack'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error process terminated
+npm error signal SIGINT
+npm error A complete log of this run can be found in: C:\Users\Kishan Pandey\AppData\Local\npm-cache\_logs\2026-03-24T17_12_21_538Z-debug-0.log
+Terminate batch job (Y/N)? 

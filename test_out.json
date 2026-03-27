@@ -1,0 +1,1 @@
+{"error":{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.profiles'","message":"Could not find the table 'public.Profiles' in the schema cache"},"data":null,"count":null,"status":404,"statusText":"Not Found"}
